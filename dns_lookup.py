@@ -15,8 +15,10 @@ Why it matters for CloudGuard:
 
 Usage: python dns_lookup.py google.com
 """
+
 import dns.resolver
 import datetime
+
 
 dns .resolver.default_resolver = dns.resolver.Resolver(configure=False)
 dns.resolver.default_resolver.nameservers = ['8.8.8.8']
