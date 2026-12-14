@@ -4,7 +4,7 @@ Date started: 2026-12-12
 
 ## Root user (the email you signed up with)
 - [x] Strong, unique password stored in a password manager
-- [ ] MFA turned on (authenticator app)
+- [x] MFA turned on (authenticator app) on the account owner sign in
 - [x] No access keys created for root
 - [ ] Root is used only for rare account tasks, never for daily work
 
